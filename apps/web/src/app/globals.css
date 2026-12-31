@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #F7F6F2;
+    color: #252622;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-canvas text-ink font-sans leading-relaxed;
+    overflow-x: hidden;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  [tabindex]:focus-visible {
+    outline: 2px solid #252622;
+    outline-offset: 2px;
+  }
+}
+
+/* Editorial typography utilities */
+.heading-editorial {
+  @apply font-serif tracking-[-0.015em] text-ink;
+}
+
+.eyebrow {
+  @apply text-[11px] font-medium uppercase tracking-[0.12em] text-ink-muted;
+}
+
+/* Print stylesheet — clean QR code counter poster printing */
+@media print {
+  body {
+    background: #ffffff !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+}

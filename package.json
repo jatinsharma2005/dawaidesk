@@ -1,0 +1,24 @@
+{
+  "name": "dawaidesk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DawaiDesk — pharmacy digital presence and information management (Phase 1: single pharmacy)",
+  "workspaces": [
+    "apps/api",
+    "apps/web"
+  ],
+  "scripts": {
+    "dev:api": "npm run dev -w apps/api",
+    "dev:web": "npm run dev -w apps/web",
+    "build": "npm run build -w apps/api && npm run build -w apps/web",
+    "typecheck": "npm run typecheck -w apps/api && npm run typecheck -w apps/web",
+    "lint": "npm run lint -w apps/api && npm run lint -w apps/web",
+    "test": "npm run test -w apps/api && npm run test -w apps/web",
+    "seed": "npm run seed -w apps/api",
+    "seed:clear": "npm run seed:clear -w apps/api",
+    "e2e": "node scripts/e2e-audit.mjs"
+  },
+  "engines": {
+    "node": ">=20.11"
+  }
+}

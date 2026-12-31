@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.next/
+out/
+coverage/
+*.log
+.env
+.env.local
+.env.*.local
+!.env.example
+apps/api/storage/
+.data/
+e2e-artifacts/
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+Thumbs.db
